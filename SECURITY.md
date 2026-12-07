@@ -63,7 +63,6 @@ This showcase site is hosted statically on **GitHub Pages**, which does not supp
   X-Content-Type-Options: nosniff
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
-```
 
 **[中文]**
 本展示門面託管於 **GitHub Pages** 靜態環境，平台不支援自訂 HTTP 回應標頭。為恪守 W3C 規範並避免「安全劇院（Security Theater）」式無效設定：
